@@ -30,6 +30,7 @@ class RegistrationOptionsRequestForm(forms.Form):
         required=False,
         choices=[
             ("es256", "ES256"),
+            ("es384", "ES384"),
             ("rs256", "RS256"),
             ("ed25519", "Ed25519"),
             ("mldsa44", "ML-DSA-44"),
